@@ -23,6 +23,25 @@ p {
 }
 
 .obr2 {
-    width: 400px;
+    width: 600px;
+    border-radius: 8px 20px 50px 100px;
+}
+
+h2 {
+    text-align: center;
+}
+
+ol {
+    margin: 0px auto;
+    width: 120px;
+    text-align: left;
+    border: 2px solid black;
+    border-radius: 7px;
+}
+
+ul {
+    margin: 0px auto;
+    width: 120px;
+    text-align: left;
 }
 
