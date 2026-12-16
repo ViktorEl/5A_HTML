@@ -8,7 +8,7 @@ body {
 h1 {
     text-align: center;
     font-size: 50px;
-    color: #0000ff;
+    color: #c30e84;
     text-shadow: 5px 5px 5px rgb(29, 147, 225);
     font-family: "Playwrite AR Guides", cursive;
 }
@@ -45,3 +45,15 @@ ul {
     text-align: left;
 }
 
+.farba-nadpisu {
+    color: #1f7427;
+}
+
+a {
+    text-decoration: none;
+    transition: color 0.3s; /* zmena farby nastane po 0.3 s */
+}
+
+a:hover {
+    color: #e31414;
+}
